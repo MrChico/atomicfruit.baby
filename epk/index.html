@@ -1,9 +1,63 @@
-<!DOCTYPE html>
+Mus<!DOCTYPE html>
 <html lang="en">
   <head>    
   <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1 maximum-scale=1">
     <meta charset="utf-8">
-    <title>Atomic Fruit</title>
+    <title>Atomic Fruit – Art rock from Berlin</title>
+    <meta name="description" content="Atomic Fruit is a Berlin-based psychedelic art rock with members from Sweden, France and Italy. Tour dates, music, videos, lyrics and press kit.">
+    <link rel="canonical" href="https://atomicfruit.baby/">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="alternate" type="text/markdown" href="/llms.txt" title="Atomic Fruit – summary for AI agents">
+
+    <!-- Social link previews -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Atomic Fruit">
+    <meta property="og:title" content="Atomic Fruit – Psychedelic Art Rock from Berlin">
+    <meta property="og:description" content="Dreamy psychedelic rock with electronic beats, analog synths and desert blues inspired guitar. Music, tour dates, videos and press kit.">
+    <meta property="og:url" content="https://atomicfruit.baby/">
+    <meta property="og:image" content="https://atomicfruit.baby/images/Atomic-Fruit-51.jpg">
+    <meta property="og:image:width" content="4581">
+    <meta property="og:image:height" content="3071">
+    <meta property="og:image:alt" content="Atomic Fruit in an abandoned factory, double exposure photo with flowers overlaid">
+
+    <!-- Structured data: who the band is. Concert dates are added as MusicEvent at the bottom of the page, generated from the show list. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MusicGroup",
+      "@id": "https://atomicfruit.baby/#band",
+      "name": "Atomic Fruit",
+      "url": "https://atomicfruit.baby/",
+      "image": "https://atomicfruit.baby/images/Atomic-Fruit-51.jpg",
+      "description": "Berlin-based band combining dreamy psychedelic rock with electronic beats and exploratory songwriting, drawing on analog synthesizers, trip hop, jungle and desert rock.",
+	"genre": ["Psychedelic rock", "Art rock", "Electronica", "Trip hop", "Progressive Rock"],
+      "foundingDate": "2021",
+      "foundingLocation": { "@type": "Place", "name": "Berlin, Germany" },
+      "email": "management@atomicfruit.baby",
+      "member": [
+        { "@type": "OrganizationRole", "roleName": "vocals, bass, guitar, synth, electronics, trumpet", "member": { "@type": "Person", "name": "Martin Lundfall" } },
+        { "@type": "OrganizationRole", "roleName": "backing vocals, guitar, bass", "member": { "@type": "Person", "name": "Raphaël Giraldi" } },
+        { "@type": "OrganizationRole", "roleName": "drums, electronics", "member": { "@type": "Person", "name": "Federico Lenzi" } }
+      ],
+      "album": [
+        { "@type": "MusicAlbum", "name": "Play Dough", "datePublished": "2023-10-21", "url": "https://atomicfruit.bandcamp.com/album/play-dough", "byArtist": { "@id": "https://atomicfruit.baby/#band" } },
+        { "@type": "MusicAlbum", "name": "Sketches of the Moon", "datePublished": "2025-02-06", "url": "https://atomicfruit.bandcamp.com/album/sketches-of-the-moon", "byArtist": { "@id": "https://atomicfruit.baby/#band" } },
+        { "@type": "MusicAlbum", "name": "Serpentine", "datePublished": "2026-10-21", "url": "https://atomicfruit.bandcamp.com/album/serpentine", "byArtist": { "@id": "https://atomicfruit.baby/#band" } }
+      ],
+      "sameAs": [
+        "https://atomicfruit.bandcamp.com/",
+        "https://open.spotify.com/artist/3uuRFQ0o6Iqa8mXe0gNjeB",
+        "https://music.apple.com/us/artist/atomic-fruit/1704142936",
+        "https://tidal.com/artist/41555924",
+        "https://www.deezer.com/us/artist/226975145",
+        "https://music.youtube.com/channel/UCUwvBfKqd0QvoACMWLcfYtw",
+        "https://www.youtube.com/@atomic_fruit",
+        "https://instagram.com/atomic_fruit",
+        "https://www.tiktok.com/@atomic.fruit",
+        "https://linktr.ee/atomic_fruit"
+      ]
+    }
+    </script>
     <link href="//cdn-images.mailchimp.com/embedcode/classic-061523.css" rel="stylesheet" type="text/css">
     <style>
         #mc_embed_signup{background:#fff; false;clear:left; font:14px Helvetica,Arial,sans-serif; width: 500px;}
@@ -68,6 +122,32 @@ html, body {
 
    .menuitem {
        padding: 15px;
+   }
+
+   /* menu items are <h2>s for crawlers/screen readers; keep the original look */
+   h2.menuitem {
+       margin: 0;
+       font-size: inherit;
+       font-weight: inherit;
+       letter-spacing: 0.35em;
+       text-indent: 0.35em; /* balances the trailing letter-spacing so text stays centered */
+   }
+
+   a.clickable {
+       color: inherit;
+       text-decoration: none;
+   }
+
+   .visually-hidden {
+       position: absolute;
+       width: 1px;
+       height: 1px;
+       margin: -1px;
+       padding: 0;
+       overflow: hidden;
+       clip: rect(0 0 0 0);
+       white-space: nowrap;
+       border: 0;
    }
    
    .menuitem:hover {
@@ -319,9 +399,10 @@ iframe {
     </style>
   </head>
   <body>
+  <h1 class="visually-hidden">Atomic Fruit</h1>
   <div id="menucontainer">
     <div id="menu">
-    <div class="menuitem" id="live">L I V E</div>
+    <h2 class="menuitem" id="live">LIVE</h2>
       <div class="sublist" id="livelist">
 	<p><div id="past" class="clickable">PAST</div>
 	<p class="sublist" id="pastlist">
@@ -381,7 +462,7 @@ iframe {
 	<br>03.03.26 <a href="https://www.tixforgigs.com/Event/68572">Ostpol, Dresden feat. Digital Carbs</a>
 	<br>04.04.26 <a href="https://billetto.se/e/atomic-fruit-biljetter-1875539">Gamla Enskede Bryggeri, Stockholm</a>
 	<br><a href="https://www.kunst-im-stadtraum.berlin/de/event/konzert-mit-atomic-fruits-parkcafe-rehberge">10.05.26 Mowe Festival, Berlin</a>
-	<a href="https://rausgegangen.de/en/events/seiren-uk-atomic-fruit-se-it-fr-neue-zukunft-0/">05.08.26 Neue Zukunft, Berlin feat. Seirén</a>
+	<br><a href="https://rausgegangen.de/en/events/seiren-uk-atomic-fruit-se-it-fr-neue-zukunft-0/">05.08.26 Neue Zukunft, Berlin feat. Seirén</a>
 	<br>11.09.26 L'escale Wissembourg
 	<br><a href="https://www.facebook.com/events/la-turbine-studio/la-turbine-festival-2/962474516777771/">12.09.26 La Turbine Festival, Uhrwiller, France</a>
 	<br><a href="https://pretix.eu/atomic-fruit/kramladen26/">24.09.26 Kramladen, Vienna feat. VYLLA</a>
@@ -399,7 +480,7 @@ iframe {
 	<br>
 	<br>
       </div>
-      <div class="menuitem" id="about">A B O U T</div>
+      <h2 class="menuitem" id="about">ABOUT</h2>
       <ul class="sublist" id="aboutlist">
 	<p>
 In one of the forgotten experiments of the 1950s, scientists bombarded plants with radiation to force new mutations, an
@@ -408,17 +489,17 @@ In the same vein, Atomic Fruit's music is always mutating, evolving.<br>
 With members from Sweden, France and Italy, the group formed in 2021 after a serendipitous meeting at a SUUNS concert. With their first show only two weeks later, the band quickly became a fixture of the Berlin underground scene with their genre defying, high intensity live sets. <br>
 Atomic Fruit combines dreamy psychedelic rock with electronic beats and exploratory songwriting. Drawing on analog synthesizers and guitar pedal tap dancing, their sound takes inspiration from trip hop, jungle, and electronica.
       </ul>
-     <div class="menuitem" id="music">M U S I C</div>
+     <h2 class="menuitem" id="music">MUSIC</h2>
             <ul class="sublist" id="musiclist">
-		<p class="clickable" onclick="window.open('https://atomicfruit.bandcamp.com/')">Bandcamp</p>
-		<p class="clickable" onclick="window.open('https://open.spotify.com/artist/3uuRFQ0o6Iqa8mXe0gNjeB?si=Eiuqt2NHRR6wNGjDrnpa1w')">Spotify</p>
-		<p class="clickable" onclick="window.open('https://music.apple.com/us/artist/atomic-fruit/1704142936')">Apple Music</p>
-		<p class="clickable" onclick="window.open('https://tidal.com/artist/41555924')">Tidal</p>
-		<p class="clickable" onclick="window.open('https://music.youtube.com/channel/UCUwvBfKqd0QvoACMWLcfYtw')">Youtube Music</p>
-		<p class="clickable" onclick="window.open('https://www.deezer.com/us/artist/226975145')">Deezer</p>
+		<p><a class="clickable" href="https://atomicfruit.bandcamp.com/" target="_blank" rel="noopener">Bandcamp</a></p>
+		<p><a class="clickable" href="https://open.spotify.com/artist/3uuRFQ0o6Iqa8mXe0gNjeB?si=Eiuqt2NHRR6wNGjDrnpa1w" target="_blank" rel="noopener">Spotify</a></p>
+		<p><a class="clickable" href="https://music.apple.com/us/artist/atomic-fruit/1704142936" target="_blank" rel="noopener">Apple Music</a></p>
+		<p><a class="clickable" href="https://tidal.com/artist/41555924" target="_blank" rel="noopener">Tidal</a></p>
+		<p><a class="clickable" href="https://music.youtube.com/channel/UCUwvBfKqd0QvoACMWLcfYtw" target="_blank" rel="noopener">Youtube Music</a></p>
+		<p><a class="clickable" href="https://www.deezer.com/us/artist/226975145" target="_blank" rel="noopener">Deezer</a></p>
 	</ul>
 
-	         <div class="menuitem" id="video">V I D E O S</div>
+	         <h2 class="menuitem" id="video">VIDEOS</h2>
 		 <ul class="sublist" id="videolist">
  
 		   <iframe src="https://www.youtube.com/embed/sILENFuAdcg?si=SE43UyeTjzjmbs3e" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><br><br>
@@ -427,7 +508,7 @@ Atomic Fruit combines dreamy psychedelic rock with electronic beats and explorat
 
 		   
 	</ul>
-<div class="menuitem" id="news">N E W S</div>
+<h2 class="menuitem" id="news">NEWS</h2>
 <ul class="sublist" id="newslist">
 
 <div id="mailchimp"></div>
@@ -441,7 +522,7 @@ fetch("mailchimp.html")
 </script>
   
 </ul>
-      <div class="menuitem" id="guestbook">G U E S T B O O K</div>
+      <h2 class="menuitem" id="guestbook">GUESTBOOK</h2>
       <div class="sublist" id="guestlist">
 	<div id="messages"></div>
 <!-- CSV parser -->
@@ -480,12 +561,13 @@ loadMessages();
 <script async src="https://cdn.customgform.com/cgf.js"></script>
       </div>
 
-     <div class="menuitem" id="contact">C O N T A C T</div>
+     <h2 class="menuitem" id="contact">CONTACT</h2>
      <ul class="sublist" id="contactlist">
-	      <p class="clickable" onclick="window.open('mailto:management@atomicfruit.baby')">management@atomicfruit.baby</p>
-	      <p class="clickable" onclick="window.open('https://atomicfruit.baby/EPK_AF.pdf')">EPK</p>
-	      <p class="clickable" onclick="window.open('https://instagram.com/atomic_fruit')">Instagram</p>
-	      <p class="clickable" onclick="window.open('https://linktr.ee/atomic_fruit')">Linktree</p>
+	      <p><a class="clickable" href="mailto:management@atomicfruit.baby">management@atomicfruit.baby</a></p>
+	      <p><a class="clickable" href="/EPK_AF.pdf" target="_blank">EPK (PDF)</a></p>
+	      <p><a class="clickable" href="/press.html">Press info</a></p>
+	      <p><a class="clickable" href="https://instagram.com/atomic_fruit" target="_blank" rel="noopener">Instagram</a></p>
+	      <p><a class="clickable" href="https://linktr.ee/atomic_fruit" target="_blank" rel="noopener">Linktree</a></p>
 	</ul>
   </div>
   </div>
@@ -504,6 +586,48 @@ loadMessages();
         </div>
     </div>
   </div>
+    <script>
+    // Publish upcoming shows as schema.org MusicEvent so they can appear in Google's event results.
+    // Source of truth is the show list above: each <br>-separated line "DD.MM.YY Venue, City feat. X"
+    // (optionally with a ticket <a href>) is picked up automatically. Past shows are skipped.
+    (function () {
+      var today = new Date().toISOString().slice(0, 10);
+      var events = [];
+      document.getElementById('pastlist').innerHTML.split(/<br\s*\/?>/i).forEach(function (line) {
+        var tmp = document.createElement('div');
+        tmp.innerHTML = line;
+        var m = tmp.textContent.trim().match(/^(\d{1,2})\.(\d{1,2})\.(\d{2})\s+(.+)$/);
+        if (!m) return;
+        var date = '20' + m[3] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[1]).slice(-2);
+        if (date < today) return;
+        var link = tmp.querySelector('a');
+        var label = m[4].replace(/\s+/g, ' ');
+        var place = label.split(/ feat\. | featuring /i)[0];
+        var comma = place.indexOf(', ');
+        var ev = {
+          "@type": "MusicEvent",
+          "name": "Atomic Fruit – " + label,
+          "startDate": date,
+          "eventStatus": "https://schema.org/EventScheduled",
+          "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+          "location": {
+            "@type": "Place",
+            "name": comma > 0 ? place.slice(0, comma) : place,
+            "address": comma > 0 ? place.slice(comma + 2) : place
+          },
+          "performer": { "@id": "https://atomicfruit.baby/#band", "@type": "MusicGroup", "name": "Atomic Fruit" },
+          "organizer": { "@type": "Organization", "name": place }
+        };
+        if (link) ev.offers = { "@type": "Offer", "url": link.href, "availability": "https://schema.org/InStock" };
+        events.push(ev);
+      });
+      if (!events.length) return;
+      var s = document.createElement('script');
+      s.type = 'application/ld+json';
+      s.textContent = JSON.stringify({ "@context": "https://schema.org", "@graph": events });
+      document.head.appendChild(s);
+    })();
+    </script>
     <script type="module" src="./dist/main.js">
     </script>
     <!-- mailchimp stuff -->
