@@ -1,0 +1,5 @@
+# Search engines and AI agents are welcome. We want to be found.
+User-agent: *
+Allow: /
+
+Sitemap: https://atomicfruit.baby/sitemap.xml
