@@ -33,7 +33,6 @@ Mus<!DOCTYPE html>
 	"genre": ["Psychedelic rock", "Art rock", "Electronica", "Trip hop", "Progressive Rock"],
       "foundingDate": "2021",
       "foundingLocation": { "@type": "Place", "name": "Berlin, Germany" },
-      "email": "management@atomicfruit.baby",
       "member": [
         { "@type": "OrganizationRole", "roleName": "vocals, bass, guitar, synth, electronics, trumpet", "member": { "@type": "Person", "name": "Martin Lundfall" } },
         { "@type": "OrganizationRole", "roleName": "backing vocals, guitar, bass", "member": { "@type": "Person", "name": "Raphaël Giraldi" } },
@@ -542,11 +541,14 @@ async function loadMessages() {
         const div = document.createElement("div");
         div.style.marginBottom = "10px";
 
-        div.innerHTML = `
-          <strong>${row.Timestamp.slice(0,10)}</strong><br>
-          ${row.Message}<br>
-	  <em>- ${row.Name}</em> 
-        `;
+        // Build with textContent, never innerHTML: names/messages are visitor input.
+        const date = document.createElement("strong");
+        date.textContent = (row.Timestamp || "").slice(0, 10);
+        const message = document.createElement("div");
+        message.textContent = row.Message || "";
+        const name = document.createElement("em");
+        name.textContent = "- " + (row.Name || "");
+        div.append(date, message, name);
 
         container.appendChild(div);
       });
@@ -563,7 +565,7 @@ loadMessages();
 
      <h2 class="menuitem" id="contact">CONTACT</h2>
      <ul class="sublist" id="contactlist">
-	      <p><a class="clickable" href="mailto:management@atomicfruit.baby">management@atomicfruit.baby</a></p>
+	      <p><a class="clickable" data-m="ybab.tiurfcimota@tnemeganam" href="/press.html">email us</a></p>
 	      <p><a class="clickable" href="/EPK_AF.pdf" target="_blank">EPK (PDF)</a></p>
 	      <p><a class="clickable" href="/press.html">Press info</a></p>
 	      <p><a class="clickable" href="https://instagram.com/atomic_fruit" target="_blank" rel="noopener">Instagram</a></p>
@@ -636,6 +638,14 @@ loadMessages();
     <script async defer src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
     <script async src="https://scripts.simpleanalyticscdn.com/auto-events.js"></script>
     <noscript><img src="https://queue.simpleanalyticscdn.com/noscript.gif" alt="" referrerpolicy="no-referrer-when-downgrade" /></noscript>
+<script>
+  // Assemble the contact address in the browser so it never appears in the HTML source.
+  document.querySelectorAll('a[data-m]').forEach(function (a) {
+    var m = a.getAttribute('data-m').split('').reverse().join('');
+    a.href = 'mai' + 'lto:' + m;
+    a.textContent = m;
+  });
+</script>
 </body>
 </html>
 <style>

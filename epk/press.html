@@ -93,7 +93,7 @@
     </ul>
 
     <h2>CONTACT &amp; BOOKING</h2>
-    <p>Email: <a href="mailto:management@atomicfruit.baby">management@atomicfruit.baby</a></p>
+    <p>Email: <a data-m="ybab.tiurfcimota@tnemeganam" href="/">see our homepage</a></p>
     <ul>
       <li><a href="/EPK_AF.pdf">Electronic press kit (English, PDF)</a></li>
       <li><a href="/EPK_AF_de.pdf">Electronic press kit (German, PDF)</a></li>
@@ -114,5 +114,13 @@
 
     <p>Tour dates: see LIVE on the <a href="/">homepage</a>. Lyrics: <a href="/lyrics.html">lyrics page</a>.</p>
   </main>
+<script>
+  // Assemble the contact address in the browser so it never appears in the HTML source.
+  document.querySelectorAll('a[data-m]').forEach(function (a) {
+    var m = a.getAttribute('data-m').split('').reverse().join('');
+    a.href = 'mai' + 'lto:' + m;
+    a.textContent = m;
+  });
+</script>
 </body>
 </html>
